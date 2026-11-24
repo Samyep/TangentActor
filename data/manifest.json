@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "data/b6_frozen_parameters.json",
+      "package_mirror": "tangent_actor/_data/b6_frozen_parameters.json",
+      "bytes": 326,
+      "SHA256": "93003fb3ad0a90b6dba157d8b5bba3c04d1f37fbdd6e2828f485f07516ac1885",
+      "source_path": "invariant_region_mlp/results/main_highdim_expansion/b6_calibration_freeze.json",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "transformation": "frozen beta/gamma subset;no recalibration"
+    },
+    {
+      "path": "data/ou_gmm_d10.npz",
+      "package_mirror": "tangent_actor/_data/ou_gmm_d10.npz",
+      "bytes": 1304,
+      "SHA256": "cac9782050c45e92296f15105e4c9fefdcc2dbb0eade1c70a8b5d76162644202",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d10.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "path": "data/ou_gmm_d100.npz",
+      "package_mirror": "tangent_actor/_data/ou_gmm_d100.npz",
+      "bytes": 4926,
+      "SHA256": "3766e77dc79db2a3dd9d1d358665da8e0b7a46119bab3d012ae0fb033396e66e",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d100.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "path": "data/ou_gmm_d20.npz",
+      "package_mirror": "tangent_actor/_data/ou_gmm_d20.npz",
+      "bytes": 1553,
+      "SHA256": "80d94f1a18dc0ea650412a2086bdcf1d45c7f6f8bd4b7d821bba3249b5282c2f",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d20.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "path": "data/ou_gmm_d200.npz",
+      "package_mirror": "tangent_actor/_data/ou_gmm_d200.npz",
+      "bytes": 5402,
+      "SHA256": "37d421f43be19792100e66915e961ca5fd9141cf8bddd1ef13e6b185f37c13c9",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d200.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "path": "data/ou_gmm_d400.npz",
+      "package_mirror": "tangent_actor/_data/ou_gmm_d400.npz",
+      "bytes": 9585,
+      "SHA256": "d71fb9d1b64f95f3fcbe494757eaa897ca9ce68ebe8ff7bdd4d1299fe53a3300",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d400.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "path": "data/ou_gmm_d50.npz",
+      "package_mirror": "tangent_actor/_data/ou_gmm_d50.npz",
+      "bytes": 2211,
+      "SHA256": "447f091299570db6c37b4492693c2e43d9ef26a2649fa23e42c2ee6820c7a1fd",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d50.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "path": "data/test_bank_hjb_log_d10_tiny.npz",
+      "package_mirror": "tangent_actor/_data/test_bank_hjb_log_d10_tiny.npz",
+      "bytes": 1110,
+      "SHA256": "4bb96a73837495b8f0d0404ed99c0d8b820f2ea427c84973df12d3a5025f8995",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_hjb_log_d10.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "deterministic first8rows of960;not representative paper-evaluation statistics"
+    },
+    {
+      "path": "data/test_bank_hjb_log_d50_tiny.npz",
+      "package_mirror": "tangent_actor/_data/test_bank_hjb_log_d50_tiny.npz",
+      "bytes": 3559,
+      "SHA256": "bfe8e68f3b5a67f7ab8b42f32f3a21b1959a7e4ae1465f6839141b9a58119684",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_hjb_log_d50.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "deterministic first8rows of960;not representative paper-evaluation statistics"
+    },
+    {
+      "path": "data/test_bank_joint_concave_d100_tiny.npz",
+      "package_mirror": "tangent_actor/_data/test_bank_joint_concave_d100_tiny.npz",
+      "bytes": 6621,
+      "SHA256": "72ccdb15346756bc8785454c1f3bfc49c7492cc3ce22f9e9b37b8f5bf729d542",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_joint_concave_d100.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "deterministic first8rows of960;not representative paper-evaluation statistics"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "external_artifacts": 22572,
+  "external_bytes": 65958434077,
+  "checkpoint_candidates": 17932,
+  "supplemental_support_assets": 30,
+  "all_originals_require_retention": true,
+  "raw_artifacts_in_ordinary_git": false,
+  "representative_checkpoints": 2,
+  "portable_checkpoint_copies": 2,
+  "original_checkpoint_copies": 2
+}

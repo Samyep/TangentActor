@@ -1,0 +1,13 @@
+{
+  "python": "3.12.9",
+  "pytorch": "2.12.0+cu130",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "cpu": "aarch64",
+  "architecture": "aarch64",
+  "cpu_count": 144,
+  "torch_cpu_threads_requested": 2,
+  "cuda_runtime": "13.0",
+  "cuda_available": false,
+  "gpu_used": false
+}

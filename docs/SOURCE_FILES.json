@@ -1,0 +1,1282 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "public_file": ".gitignore",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "README.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "RELEASE_NOTES.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "SHA256SUMS",
+      "source_path": "NEW derived release provenance/integrity metadata",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "derived inventory;self hashes belong to SHA256SUMS, which excludes itself"
+    },
+    {
+      "public_file": "TEST_REPORT.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "artifacts/INVENTORY_SUMMARY.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "DELTA_TANGENTACTOR_INVENTORY.md + read-only source-artifact bytes",
+          "source_commit": null
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "artifacts/checkpoints/README.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "DELTA_TANGENTACTOR_INVENTORY.md + read-only source-artifact bytes",
+          "source_commit": null
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "artifacts/checkpoints/manifest.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "DELTA_TANGENTACTOR_INVENTORY.md + read-only source-artifact bytes",
+          "source_commit": null
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "artifacts/checkpoints/representatives.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "DELTA_TANGENTACTOR_INVENTORY.md + read-only source-artifact bytes",
+          "source_commit": null
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "artifacts/checkpoints/support_assets.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "DELTA_TANGENTACTOR_INVENTORY.md + read-only source-artifact bytes",
+          "source_commit": null
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "artifacts/external_artifacts_manifest.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "DELTA_TANGENTACTOR_INVENTORY.md + read-only source-artifact bytes",
+          "source_commit": null
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/README.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/paper_allen_cahn.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/paper_b6_fullrank.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/paper_dense_fourier.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/paper_hjb_log.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/paper_joint_concave.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/paper_joint_convex.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/paper_mlp_failure.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/paper_nonconvex_coupled.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/paper_ou_gmm.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/smoke_hjb_log.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/smoke_joint.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/variant_low_rank.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/variant_no_mcv.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/variant_no_terminal_anchor.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/variant_no_updates.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "configs/variant_standard.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "data/README.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/results/main_highdim_expansion/b6_calibration_freeze.json",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "data/b6_frozen_parameters.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/results/main_highdim_expansion/b6_calibration_freeze.json",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "data/manifest.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/results/main_highdim_expansion/b6_calibration_freeze.json",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "data/ou_gmm_d10.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d10.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "public_file": "data/ou_gmm_d100.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d100.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "public_file": "data/ou_gmm_d20.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d20.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "public_file": "data/ou_gmm_d200.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d200.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "public_file": "data/ou_gmm_d400.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d400.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "public_file": "data/ou_gmm_d50.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d50.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes"
+    },
+    {
+      "public_file": "data/test_bank_hjb_log_d10_tiny.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_hjb_log_d10.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "deterministic first8rows of960;not representative paper-evaluation statistics"
+    },
+    {
+      "public_file": "data/test_bank_hjb_log_d50_tiny.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_hjb_log_d50.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "deterministic first8rows of960;not representative paper-evaluation statistics"
+    },
+    {
+      "public_file": "data/test_bank_joint_concave_d100_tiny.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_joint_concave_d100.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "deterministic first8rows of960;not representative paper-evaluation statistics"
+    },
+    {
+      "public_file": "docs/ALGORITHM_AND_INTERFACES.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/BENCHMARK_DEFINITIONS.md",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/BENCHMARK_DEFINITIONS.md",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "e3a0a07ae8eaa15b1193e5a5a29aa21c54fa49b3ef4bf068d79dff02b5cdab38",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "docs/EXAMPLE_RESULTS.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/INSTALLED_WHEEL_RESULT.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/LICENSE_STATUS.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/PUBLIC_SCAN.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/RUNNER_SCOPE.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/SOURCE_FILES.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/SOURCE_PARITY.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/SOURCE_PROVENANCE.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/SOURCE_REVISION_CHECKS.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/TEST_RESULTS.xml",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "docs/VALIDATION_ENVIRONMENT.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "examples/evaluate_checkpoint.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "examples/hjb_log_smoke.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "examples/joint_smoke.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "pyproject.toml",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "results/COMPONENT_ABLATION_REPORT.md",
+      "source_path": "invariant_region_mlp/docs/FINAL_COMPONENT_ABLATION_REPORT.md",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "ec2a04cdac740c81160346ff5fd654bd9cbdcf7c75a41f66be34ad53cc3f9d73",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/HIGHDIM_SNAPSHOT_REPORT.md",
+      "source_path": "invariant_region_mlp/docs/ICML_MAIN_HIGHDIM_EXPANSION_REPORT.md",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "source_sha256": "858cc6ef2ebd2dc62dc1347c3c0b85942a521f16fcf8624d3baea0568a3e50a4",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/README.md",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "results/WHOLE_FUNCTION_FINAL_REPORT.md",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/WHOLE_FUNCTION_FINAL_REPORT.md",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "91e7d8076eec1e80195f630ec3500a1b9c7784ad662b7c419ad9c8f3dae034a6",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/component_ABLATION_SEED_METRICS.csv",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/ABLATION_SEED_METRICS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "f7f1c09e38c3320ca2ca4977e2e8749d11b0cad1278cd0bf1679444df41473fc",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/component_ABLATION_SUMMARY.csv",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/ABLATION_SUMMARY.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "086ebc206eea14aa73f73eac9f61060775475fec0ca0d4b46bdd579f139c52f8",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/component_ACTOR_ITERATION_SUMMARY.csv",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/ACTOR_ITERATION_SUMMARY.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "09401b12dd9a0c8f8a56496a63c8d5f2d7effbb934cf3dc5e4e5cffb88f0e91b",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/component_MCV_INFERENCE_ONLY_SEED_METRICS.csv",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/MCV_INFERENCE_ONLY_SEED_METRICS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "df212c0e302805a99ccf540076ced12658eb2820efdab86958d2bcdf3c445d61",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/component_MCV_INFERENCE_ONLY_SUMMARY.csv",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/MCV_INFERENCE_ONLY_SUMMARY.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "47d8d74c0949d8d56c4bad452c6b2a1651af16443295a30800f7d036d30d9b31",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/figures/actor_iteration_ablation.pdf",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/figures/actor_iteration_ablation.pdf",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "0262b12846372d37a63334e551590ae2abed10bda74815c174b1804645447997",
+      "changes": "byte-identical historical compact figure;not regenerated from smoke results"
+    },
+    {
+      "public_file": "results/figures/component_ablation.pdf",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/figures/component_ablation.pdf",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "e50e365d7b75ba95a67de988ae0388fc7243d2ba5e521d0853786355a3501d4b",
+      "changes": "byte-identical historical compact figure;not regenerated from smoke results"
+    },
+    {
+      "public_file": "results/figures/whole_function_accuracy_comparison.pdf",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/whole_function_figures/whole_function_accuracy_comparison.pdf",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "7ade03e73cfd124b982befcceca035516d6d6eb4a15b3406a049f83d0e13117c",
+      "changes": "byte-identical historical compact figure;not regenerated from smoke results"
+    },
+    {
+      "public_file": "results/figures/whole_function_dimension_scaling.pdf",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/whole_function_figures/whole_function_dimension_scaling.pdf",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "eafac5bb36ec0830c740346a97696d5214105390153e600f0ebafddc99bb4dfd",
+      "changes": "byte-identical historical compact figure;not regenerated from smoke results"
+    },
+    {
+      "public_file": "results/highdim_b6_calibration_freeze.json",
+      "source_path": "invariant_region_mlp/results/main_highdim_expansion/b6_calibration_freeze.json",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "source_sha256": "a9c60d26b2a372ed703baf1acb7b3dc554d537318bc6dbf6680cb5f7e53fb70f",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/highdim_parameter_and_test_bank_manifest.json",
+      "source_path": "invariant_region_mlp/results/main_highdim_expansion/parameter_and_test_bank_manifest.json",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "source_sha256": "98b9456703566a81ec98cbfd097cfdf1c37b8d8aac0a8d935c99c56fd6cff1bf",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/manifest.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "results/suite_ABLATION_RESULTS.csv",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/ABLATION_RESULTS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "954fa8850491063565370e01b43d3ef3012cfaa196aba907549a0a1cdde4cac6",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/suite_AGGREGATION_STATUS.json",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/AGGREGATION_STATUS.json",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "1e60f981b7642afb0044982bfb6458e62e13a1a119d436d5ea8b7ca639aa9be3",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/suite_DIMENSION_SCALING.csv",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/DIMENSION_SCALING.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "0600646018d9bee96acbc9db3070ca557f0f943aa542727b978d83ab24de84a2",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/suite_FROZEN_PROTOCOL.json",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/FROZEN_PROTOCOL.json",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "475e13179af18b1af4966a3556625f35b1825fa64bc808520febf4bfdc5e9cad",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/suite_MAIN_RESULTS.csv",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/MAIN_RESULTS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "ea568b82212bd05b6bdad4e0db242f8a551379ff4fa5bca8a049d8b041f4b0f9",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/suite_WHOLE_FUNCTION_EXECUTION_STATUS.json",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/WHOLE_FUNCTION_EXECUTION_STATUS.json",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "74189ccadabfd64ad4ce2c58b76ad913281647aae203fb381dcd558c1a1ed6c7",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "results/suite_WHOLE_FUNCTION_RESULTS.csv",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/WHOLE_FUNCTION_RESULTS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "8db610d58d25340f0f73dcb74cf4eaf7e254dbfadff8042f43f98b7ba845e386",
+      "changes": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "public_file": "scripts/import_checkpoint.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "scripts/train.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "scripts/verify_data.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "tangent_actor/__init__.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "tangent_actor/__main__.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "tangent_actor/_data/b6_frozen_parameters.json",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/results/main_highdim_expansion/b6_calibration_freeze.json",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/_data/ou_gmm_d10.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d10.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/_data/ou_gmm_d100.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d100.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/_data/ou_gmm_d20.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d20.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/_data/ou_gmm_d200.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d200.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/_data/ou_gmm_d400.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d400.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/_data/ou_gmm_d50.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d50.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "byte-identical official frozen OU input;_data mirror has same bytes;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/_data/test_bank_hjb_log_d10_tiny.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_hjb_log_d10.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "deterministic first8rows of960;not representative paper-evaluation statistics;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/_data/test_bank_hjb_log_d50_tiny.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_hjb_log_d50.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "deterministic first8rows of960;not representative paper-evaluation statistics;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/_data/test_bank_joint_concave_d100_tiny.npz",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_joint_concave_d100.npz",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "deterministic first8rows of960;not representative paper-evaluation statistics;byte-identical installed-package mirror"
+    },
+    {
+      "public_file": "tangent_actor/ablation_fitters.py",
+      "source_path": "invariant_region_mlp/experiments/final_component_ablation/fitters.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "import-only relocation;algorithm definitions identical"
+    },
+    {
+      "public_file": "tangent_actor/ablation_models.py",
+      "source_path": "invariant_region_mlp/experiments/final_component_ablation/models.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "import-only relocation;algorithm definitions identical"
+    },
+    {
+      "public_file": "tangent_actor/ambient.py",
+      "source_path": "invariant_region_mlp/experiments/original_pde_benchmark_comparison/models.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "97f760e607cf59981847af543ce6ec71c7e08ca41bcd9f245d3fee0ff6a762de",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/api.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "public_file": "tangent_actor/benchmarks.py",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/benchmarks.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "e6a585b2ac82ca899b8bfa359bbf5c89dd2005ab5f01284e9da52c30d4943454",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/dense_actor.py",
+      "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/joint_actor.py",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "source_sha256": "8fe7c29c1ee0225088b6200287136d8d7d6f66c2f5df3a713bb143b263af011e",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/dense_training.py",
+      "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/joint_training.py",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "source_sha256": "e8207f20cce70fa72cdbb1d4766bccdb3cbb0d5b3507c3a87b376a44ee57e50e",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/drivers.py",
+      "source_path": "invariant_region_mlp/experiments/convex_concave_semilinear_extended/drivers.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "33c11cfd18e038640704a55b45972c89586035c8e807b5e974fd1c7676487b71",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/feynman_kac.py",
+      "source_path": "invariant_region_mlp/experiments/original_pde_benchmark_comparison/tangent_solver.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "39973d4557bba11453cfff356dcd47e52b878d23a9e96e62b6bb55e399f1af57",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/highdim.py",
+      "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/benchmarks.py",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "source_sha256": "8b5d7b4879ac8ff3c150b5e66836a970d9bc0a046bc241a7505c48f6dfb9172e",
+      "changes": "exact named definitions also from mechanism_suite/equations.py:ExactEquation and main_highdim_pilot/equations.py:array_sha256,DenseFourierDriver;BASE_SEED preserved20261201; copy read-only dense b array before torch.as_tensor without changing its values"
+    },
+    {
+      "public_file": "tangent_actor/joint_evaluation.py",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_accuracy_frontier/solver.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "70dd48705b4b07c43865b73fab56be1d348dffd2c6c6052e885fa174ee35a36c",
+      "changes": "exact evaluate_policy extraction;portable imports only"
+    },
+    {
+      "public_file": "tangent_actor/joint_fk.py",
+      "source_path": "invariant_region_mlp/experiments/convex_concave_semilinear_extended/core.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "2d9ef0b43d0340c72bb30ca7ea92367310186bce3724536671ed80b721425f32",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/joint_mcv.py",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_mcv_training/labels.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "dd0857a9956b8c07eae2ce954f90829bffb3d6346add7f223d27f03cc209e56e",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/joint_models.py",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_scaling_diagnosis/models.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "eb05f8df084228cf3beb6cc9fa129e976c0a29f6e5cdd016336ed7ec22141504",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/joint_training.py",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_scaling_diagnosis/training.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "48f2d1edab80376abec09013aba1f54d6a0a977d2152aac6551b04fe9d415f14",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/legacy_models.py",
+      "source_path": "invariant_region_mlp/experiments/convex_concave_semilinear_extended/models.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "17d90371ba296ccd0653c46e2150a6f7c42a7cbb4e17c66984773749f06813d9",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/low_rank.py",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_accuracy_frontier/low_rank_actor.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "1009f72f6ff6073627fc224a95e9079d6673b48099742a18c18031054a06bbae",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/references.py",
+      "source_path": "invariant_region_mlp/experiments/original_pde_benchmark_comparison/references.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "e66cfc348c4585adec2376a4c0c5d72907184b18f8e05368e2c2a24860a1338a",
+      "changes": "exact HJB quadrature functions extracted;unused external baseline imports omitted"
+    },
+    {
+      "public_file": "tangent_actor/selection_joint.py",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/run_joint_actor.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "source reference-free noise-corrected score and sampling helpers; estimator argument generalized to preserve plain-label ablation as in final_component_ablation/run_ablation.py; extra standard-family dispatch; no numerical score formula changes"
+    },
+    {
+      "public_file": "tangent_actor/selection_standard.py",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/run_standard_actor.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "changes": "source reference-free noise-corrected score and sampling helpers; estimator argument generalized to preserve plain-label ablation as in final_component_ablation/run_ablation.py; extra standard-family dispatch; no numerical score formula changes"
+    },
+    {
+      "public_file": "tangent_actor/sine_drivers.py",
+      "source_path": "invariant_region_mlp/experiments/tangent_actor_accuracy_frontier/drivers.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "b7d25f5b7474c3cd4962bd39efed807cf84dba9249b17195e90da457208e6d10",
+      "changes": "import-only relocation"
+    },
+    {
+      "public_file": "tangent_actor/utils.py",
+      "source_path": "invariant_region_mlp/experiments/original_pde_benchmark_comparison/common.py",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "source_sha256": "e8a79a246a3dec7b19d09ed1c16c777083e5766c277b6520566cc1bd384463e5",
+      "changes": "exact RNG/synchronization/save helpers extracted;directory assumptions omitted"
+    },
+    {
+      "public_file": "tests/test_release.py",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "based_on": [
+        {
+          "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/",
+          "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b"
+        },
+        {
+          "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/",
+          "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3"
+        }
+      ],
+      "changes": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "files_scanned": 117,
+  "npz_containers_inspected": 18,
+  "rules": [
+    "private_machine_path",
+    "private_user_or_host",
+    "private_key",
+    "github_token",
+    "aws_key",
+    "assigned_credential",
+    "private_scheduler_config"
+  ],
+  "findings": [],
+  "scope": "Public source candidate only;private preservation/handoff manifests intentionally retain original paths. Local runs/build/cache/Git internals excluded from publication.",
+  "license_status": "LICENSE_PENDING"
+}

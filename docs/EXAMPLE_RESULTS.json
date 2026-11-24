@@ -1,0 +1,170 @@
+[
+  {
+    "name": "hjb_log_smoke",
+    "command": [
+      "python",
+      "examples/hjb_log_smoke.py"
+    ],
+    "returncode": 0,
+    "wall_seconds": 3.968473315006122,
+    "summary": {
+      "pde": "hjb_log",
+      "dimension": 4,
+      "updates": 2,
+      "selected_iteration": 0,
+      "variant": "full",
+      "estimator": "mcv",
+      "wall_seconds": 1.7236444760346785,
+      "evaluation": {
+        "paths": 8,
+        "antithetic_pairs": 4,
+        "time_steps": 4,
+        "seed": 90002,
+        "mcv": true,
+        "mcv_alpha": 1.0,
+        "weight_ess_fraction": 1.0,
+        "mean_plain_pair_variance": 0.0929621879530953,
+        "mean_mcv_pair_variance": 0.07740945101730944,
+        "variance_reduction": 1.200915220704874,
+        "mean_plain_mc_se": 0.11697909290010372,
+        "mean_mcv_mc_se": 0.10625737210887973,
+        "nonfinite_count": 0,
+        "wall_seconds": 0.004947064910084009,
+        "peak_gpu_bytes": null
+      },
+      "output_mean_plain": 1.2995468340814114,
+      "output_mean_mcv": 1.2600235072895885,
+      "finite": true,
+      "selection": "reference_free",
+      "ground_truth_used_for_selection": false,
+      "primary_estimator": "mcv",
+      "primary_output_mean": 1.2600235072895885,
+      "selection_candidates": 3
+    }
+  },
+  {
+    "name": "joint_smoke",
+    "command": [
+      "python",
+      "examples/joint_smoke.py"
+    ],
+    "returncode": 0,
+    "wall_seconds": 3.965392460930161,
+    "summary": {
+      "pde": "nonconvex_coupled",
+      "dimension": 4,
+      "updates": 2,
+      "selected_iteration": 1,
+      "variant": "full",
+      "estimator": "mcv",
+      "wall_seconds": 1.7548494020011276,
+      "evaluation": {
+        "paths": 8,
+        "antithetic_pairs": 4,
+        "time_steps": 4,
+        "seed": 90002,
+        "mcv_alpha": 1.0,
+        "mean_plain_pair_variance": 0.00195178177481418,
+        "mean_mcv_pair_variance": 0.0008692018489332893,
+        "variance_reduction": 2.245487371212412,
+        "mean_plain_mc_se": 0.007809813087580465,
+        "mean_mcv_mc_se": 0.0052117710789294355,
+        "weight_ess_fraction": 0.9689978385672822,
+        "weight_min": 0.4332153797149658,
+        "weight_max": 0.896523654460907,
+        "nonfinite_count": 0,
+        "wall_seconds": 0.008228841936215758,
+        "peak_gpu_bytes": null
+      },
+      "output_mean_plain": 0.48224521055817604,
+      "output_mean_mcv": 0.471753784455359,
+      "finite": true,
+      "selection": "reference_free",
+      "ground_truth_used_for_selection": false,
+      "primary_estimator": "mcv",
+      "primary_output_mean": 0.471753784455359,
+      "selection_candidates": 3
+    }
+  },
+  {
+    "name": "hjb_checkpoint",
+    "command": [
+      "python",
+      "examples/evaluate_checkpoint.py",
+      "--checkpoint",
+      "../handoff/checkpoints/hjb_log_d50_mature_s0_a4.pt",
+      "--bank",
+      "test_bank_hjb_log_d50_tiny.npz"
+    ],
+    "returncode": 0,
+    "wall_seconds": 1.8037392660044134,
+    "summary": {
+      "checkpoint_iteration": 4,
+      "states": 8,
+      "finite": true,
+      "mean_mcv": 3.641932141035795,
+      "metrics": {
+        "paths": 16,
+        "antithetic_pairs": 8,
+        "time_steps": 8,
+        "seed": 9001,
+        "mcv": true,
+        "mcv_alpha": 1.0,
+        "weight_ess_fraction": 1.0,
+        "mean_plain_pair_variance": 0.01110551137690255,
+        "mean_mcv_pair_variance": 0.001107858276408867,
+        "variance_reduction": 10.0243069112605,
+        "mean_plain_mc_se": 0.030440829043635313,
+        "mean_mcv_mc_se": 0.009931920724185705,
+        "nonfinite_count": 0,
+        "wall_seconds": 0.06319040397647768,
+        "peak_gpu_bytes": null
+      }
+    }
+  },
+  {
+    "name": "joint_checkpoint",
+    "command": [
+      "python",
+      "examples/evaluate_checkpoint.py",
+      "--checkpoint",
+      "../handoff/checkpoints/joint_concave_d100_k2_mature_s0_a3.pt"
+    ],
+    "returncode": 0,
+    "wall_seconds": 1.8422236919868737,
+    "summary": {
+      "checkpoint_iteration": 3,
+      "states": 8,
+      "finite": true,
+      "mean_mcv": 0.5672949263826013,
+      "metrics": {
+        "paths": 16,
+        "antithetic_pairs": 8,
+        "time_steps": 8,
+        "seed": 9001,
+        "mcv_alpha": 1.0,
+        "mean_plain_pair_variance": 0.0014009456320397784,
+        "mean_mcv_pair_variance": 0.0003178869584521207,
+        "variance_reduction": 4.407056014066664,
+        "mean_plain_mc_se": 0.004678651034285581,
+        "mean_mcv_mc_se": 0.0022286730863485533,
+        "weight_ess_fraction": 0.9933521504285711,
+        "weight_min": 0.7690727710723877,
+        "weight_max": 1.2705190181732178,
+        "nonfinite_count": 0,
+        "wall_seconds": 0.0706696700071916,
+        "peak_gpu_bytes": null
+      }
+    }
+  },
+  {
+    "name": "data_verification",
+    "command": [
+      "python",
+      "scripts/verify_data.py"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.09413412399590015,
+    "summary": "PASS 10 bundled-data checksums"
+  }
+]

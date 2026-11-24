@@ -1,0 +1,77 @@
+[
+  {
+    "file": "tangent_actor/benchmarks.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 5
+  },
+  {
+    "file": "tangent_actor/ambient.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 3
+  },
+  {
+    "file": "tangent_actor/feynman_kac.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 7
+  },
+  {
+    "file": "tangent_actor/drivers.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 10
+  },
+  {
+    "file": "tangent_actor/legacy_models.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 3
+  },
+  {
+    "file": "tangent_actor/joint_fk.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 9
+  },
+  {
+    "file": "tangent_actor/joint_models.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 5
+  },
+  {
+    "file": "tangent_actor/joint_training.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 4
+  },
+  {
+    "file": "tangent_actor/joint_mcv.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 2
+  },
+  {
+    "file": "tangent_actor/sine_drivers.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 2
+  },
+  {
+    "file": "tangent_actor/low_rank.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 7
+  },
+  {
+    "file": "tangent_actor/dense_actor.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 1
+  },
+  {
+    "file": "tangent_actor/dense_training.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 2
+  },
+  {
+    "file": "tangent_actor/ablation_models.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 4
+  },
+  {
+    "file": "tangent_actor/ablation_fitters.py",
+    "all_algorithm_definition_ASTs_identical": true,
+    "definitions": 2
+  }
+]

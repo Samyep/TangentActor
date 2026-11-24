@@ -1,0 +1,275 @@
+[
+  {
+    "public_file": "tangent_actor/benchmarks.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/benchmarks.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/ambient.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/original_pde_benchmark_comparison/models.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/feynman_kac.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/original_pde_benchmark_comparison/tangent_solver.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/drivers.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/convex_concave_semilinear_extended/drivers.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/legacy_models.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/convex_concave_semilinear_extended/models.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/joint_fk.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/convex_concave_semilinear_extended/core.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/joint_models.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/tangent_actor_scaling_diagnosis/models.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/joint_training.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/tangent_actor_scaling_diagnosis/training.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/joint_mcv.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/tangent_actor_mcv_training/labels.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/sine_drivers.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/tangent_actor_accuracy_frontier/drivers.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/low_rank.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/tangent_actor_accuracy_frontier/low_rank_actor.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/joint_evaluation.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/tangent_actor_accuracy_frontier/solver.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/highdim.py",
+    "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+    "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/benchmarks.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/dense_actor.py",
+    "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+    "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/joint_actor.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/dense_training.py",
+    "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+    "source_path": "invariant_region_mlp/experiments/main_highdim_expansion/joint_training.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/references.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/original_pde_benchmark_comparison/references.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "tangent_actor/utils.py",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/original_pde_benchmark_comparison/common.py",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/suite_FROZEN_PROTOCOL.json",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/FROZEN_PROTOCOL.json",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/suite_WHOLE_FUNCTION_RESULTS.csv",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/WHOLE_FUNCTION_RESULTS.csv",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/suite_MAIN_RESULTS.csv",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/MAIN_RESULTS.csv",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/suite_DIMENSION_SCALING.csv",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/DIMENSION_SCALING.csv",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/suite_ABLATION_RESULTS.csv",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/ABLATION_RESULTS.csv",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/suite_AGGREGATION_STATUS.json",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/AGGREGATION_STATUS.json",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/suite_WHOLE_FUNCTION_EXECUTION_STATUS.json",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/WHOLE_FUNCTION_EXECUTION_STATUS.json",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/component_ABLATION_SUMMARY.csv",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/final_component_ablation/ABLATION_SUMMARY.csv",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/component_ABLATION_SEED_METRICS.csv",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/final_component_ablation/ABLATION_SEED_METRICS.csv",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/component_MCV_INFERENCE_ONLY_SUMMARY.csv",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/final_component_ablation/MCV_INFERENCE_ONLY_SUMMARY.csv",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/component_MCV_INFERENCE_ONLY_SEED_METRICS.csv",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/final_component_ablation/MCV_INFERENCE_ONLY_SEED_METRICS.csv",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/component_ACTOR_ITERATION_SUMMARY.csv",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/final_component_ablation/ACTOR_ITERATION_SUMMARY.csv",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/COMPONENT_ABLATION_REPORT.md",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/docs/FINAL_COMPONENT_ABLATION_REPORT.md",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/WHOLE_FUNCTION_FINAL_REPORT.md",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/WHOLE_FUNCTION_FINAL_REPORT.md",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/HIGHDIM_SNAPSHOT_REPORT.md",
+    "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+    "source_path": "invariant_region_mlp/docs/ICML_MAIN_HIGHDIM_EXPANSION_REPORT.md",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "docs/BENCHMARK_DEFINITIONS.md",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/experiments/tangent_actor_icml_final_suite/BENCHMARK_DEFINITIONS.md",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/highdim_b6_calibration_freeze.json",
+    "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+    "source_path": "invariant_region_mlp/results/main_highdim_expansion/b6_calibration_freeze.json",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/highdim_parameter_and_test_bank_manifest.json",
+    "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+    "source_path": "invariant_region_mlp/results/main_highdim_expansion/parameter_and_test_bank_manifest.json",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/figures/whole_function_accuracy_comparison.pdf",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/whole_function_figures/whole_function_accuracy_comparison.pdf",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/figures/whole_function_dimension_scaling.pdf",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/whole_function_figures/whole_function_dimension_scaling.pdf",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/figures/component_ablation.pdf",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/final_component_ablation/figures/component_ablation.pdf",
+    "source_matches_named_commit": true,
+    "reason": null
+  },
+  {
+    "public_file": "results/figures/actor_iteration_ablation.pdf",
+    "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+    "source_path": "invariant_region_mlp/results/final_component_ablation/figures/actor_iteration_ablation.pdf",
+    "source_matches_named_commit": true,
+    "reason": null
+  }
+]

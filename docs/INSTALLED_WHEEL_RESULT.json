@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "wheel": "tangent_actor-0.1.0rc1-py3-none-any.whl",
+  "wheel_bytes": 92020,
+  "wheel_SHA256": "275ec840f836e8b7861c27767c93d71e4fe4da93072aa562d13cdd3a8b957c10",
+  "wall_seconds": 10.178706713020802,
+  "checks": {
+    "imported_from_installed_wheel": true,
+    "bundled_data_available": true,
+    "one_update_and_evaluation_completed": true,
+    "finite": true
+  },
+  "network_dependency_resolution": false,
+  "source_checkout_on_import_path": false
+}

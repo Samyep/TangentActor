@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "results/COMPONENT_ABLATION_REPORT.md",
+      "bytes": 10762,
+      "SHA256": "ec2a04cdac740c81160346ff5fd654bd9cbdcf7c75a41f66be34ad53cc3f9d73",
+      "source_path": "invariant_region_mlp/docs/FINAL_COMPONENT_ABLATION_REPORT.md",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/HIGHDIM_SNAPSHOT_REPORT.md",
+      "bytes": 4747,
+      "SHA256": "858cc6ef2ebd2dc62dc1347c3c0b85942a521f16fcf8624d3baea0568a3e50a4",
+      "source_path": "invariant_region_mlp/docs/ICML_MAIN_HIGHDIM_EXPANSION_REPORT.md",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/README.md",
+      "bytes": 1979,
+      "SHA256": "a04c1bbd66f991d36e5541793f791988e0f06283a6cdbaf7b96d7deb072729a8",
+      "source_path": "NEW release packaging;no pre-existing standalone file",
+      "source_commit": null,
+      "transformation": "new orchestration, configuration, validation, documentation or derived integrity/retention metadata;not an original algorithm module"
+    },
+    {
+      "path": "results/WHOLE_FUNCTION_FINAL_REPORT.md",
+      "bytes": 8924,
+      "SHA256": "91e7d8076eec1e80195f630ec3500a1b9c7784ad662b7c419ad9c8f3dae034a6",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/WHOLE_FUNCTION_FINAL_REPORT.md",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/component_ABLATION_SEED_METRICS.csv",
+      "bytes": 119815,
+      "SHA256": "cb28e97d393765743bf816ac72def02f7e4182958b7ed4b9dbeef96178ee0797",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/ABLATION_SEED_METRICS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/component_ABLATION_SUMMARY.csv",
+      "bytes": 6036,
+      "SHA256": "086ebc206eea14aa73f73eac9f61060775475fec0ca0d4b46bdd579f139c52f8",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/ABLATION_SUMMARY.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/component_ACTOR_ITERATION_SUMMARY.csv",
+      "bytes": 16785,
+      "SHA256": "2e2d2a3be5b3fd77eef9530379784cd61d5453ddcf1d531f0478bb58dfb327b8",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/ACTOR_ITERATION_SUMMARY.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/component_MCV_INFERENCE_ONLY_SEED_METRICS.csv",
+      "bytes": 5967,
+      "SHA256": "df212c0e302805a99ccf540076ced12658eb2820efdab86958d2bcdf3c445d61",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/MCV_INFERENCE_ONLY_SEED_METRICS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/component_MCV_INFERENCE_ONLY_SUMMARY.csv",
+      "bytes": 2521,
+      "SHA256": "47d8d74c0949d8d56c4bad452c6b2a1651af16443295a30800f7d036d30d9b31",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/MCV_INFERENCE_ONLY_SUMMARY.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/figures/actor_iteration_ablation.pdf",
+      "bytes": 24443,
+      "SHA256": "0262b12846372d37a63334e551590ae2abed10bda74815c174b1804645447997",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/figures/actor_iteration_ablation.pdf",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical historical compact figure;not regenerated from smoke results"
+    },
+    {
+      "path": "results/figures/component_ablation.pdf",
+      "bytes": 148817,
+      "SHA256": "e50e365d7b75ba95a67de988ae0388fc7243d2ba5e521d0853786355a3501d4b",
+      "source_path": "invariant_region_mlp/results/final_component_ablation/figures/component_ablation.pdf",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical historical compact figure;not regenerated from smoke results"
+    },
+    {
+      "path": "results/figures/whole_function_accuracy_comparison.pdf",
+      "bytes": 31697,
+      "SHA256": "7ade03e73cfd124b982befcceca035516d6d6eb4a15b3406a049f83d0e13117c",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/whole_function_figures/whole_function_accuracy_comparison.pdf",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical historical compact figure;not regenerated from smoke results"
+    },
+    {
+      "path": "results/figures/whole_function_dimension_scaling.pdf",
+      "bytes": 31249,
+      "SHA256": "eafac5bb36ec0830c740346a97696d5214105390153e600f0ebafddc99bb4dfd",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/whole_function_figures/whole_function_dimension_scaling.pdf",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "byte-identical historical compact figure;not regenerated from smoke results"
+    },
+    {
+      "path": "results/highdim_b6_calibration_freeze.json",
+      "bytes": 10598,
+      "SHA256": "a9c60d26b2a372ed703baf1acb7b3dc554d537318bc6dbf6680cb5f7e53fb70f",
+      "source_path": "invariant_region_mlp/results/main_highdim_expansion/b6_calibration_freeze.json",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/highdim_parameter_and_test_bank_manifest.json",
+      "bytes": 27366,
+      "SHA256": "761ec1f291e5e6a9cc4a05f85b1f0d60f64ebdd487cdba15cbf4cb3a33c68390",
+      "source_path": "invariant_region_mlp/results/main_highdim_expansion/parameter_and_test_bank_manifest.json",
+      "source_commit": "5fa6f34ea33e1f9a61c0e31f837de05b91dbd4b3",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/suite_ABLATION_RESULTS.csv",
+      "bytes": 77338,
+      "SHA256": "954fa8850491063565370e01b43d3ef3012cfaa196aba907549a0a1cdde4cac6",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/ABLATION_RESULTS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/suite_AGGREGATION_STATUS.json",
+      "bytes": 558,
+      "SHA256": "1e60f981b7642afb0044982bfb6458e62e13a1a119d436d5ea8b7ca639aa9be3",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/AGGREGATION_STATUS.json",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/suite_DIMENSION_SCALING.csv",
+      "bytes": 19671,
+      "SHA256": "0600646018d9bee96acbc9db3070ca557f0f943aa542727b978d83ab24de84a2",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/DIMENSION_SCALING.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/suite_FROZEN_PROTOCOL.json",
+      "bytes": 4571,
+      "SHA256": "475e13179af18b1af4966a3556625f35b1825fa64bc808520febf4bfdc5e9cad",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/FROZEN_PROTOCOL.json",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/suite_MAIN_RESULTS.csv",
+      "bytes": 286835,
+      "SHA256": "015b161d48f17717eabe5324fa9f25565765e47d73796472687c4693bd25c302",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/MAIN_RESULTS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/suite_WHOLE_FUNCTION_EXECUTION_STATUS.json",
+      "bytes": 401,
+      "SHA256": "74189ccadabfd64ad4ce2c58b76ad913281647aae203fb381dcd558c1a1ed6c7",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/WHOLE_FUNCTION_EXECUTION_STATUS.json",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    },
+    {
+      "path": "results/suite_WHOLE_FUNCTION_RESULTS.csv",
+      "bytes": 195434,
+      "SHA256": "5fc9d48a8b23a5cf45291a6e0f4910a9a7e38af2c1a5d327a9f68c79da9efb73",
+      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/WHOLE_FUNCTION_RESULTS.csv",
+      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "transformation": "compact source artifact copied;local path/host/account identifiers replaced with logical origin locators;numeric metrics unchanged"
+    }
+  ],
+  "self_excluded": true
+}

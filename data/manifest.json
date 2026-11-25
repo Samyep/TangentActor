@@ -20,15 +20,6 @@
       "transformation": "byte-identical official frozen OU input;_data mirror has same bytes"
     },
     {
-      "path": "data/ou_gmm_d100.npz",
-      "package_mirror": "tangent_actor/_data/ou_gmm_d100.npz",
-      "bytes": 4926,
-      "SHA256": "3766e77dc79db2a3dd9d1d358665da8e0b7a46119bab3d012ae0fb033396e66e",
-      "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/ou_gmm_d100.npz",
-      "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
-      "transformation": "byte-identical official frozen OU input;_data mirror has same bytes"
-    },
-    {
       "path": "data/ou_gmm_d20.npz",
       "package_mirror": "tangent_actor/_data/ou_gmm_d20.npz",
       "bytes": 1553,
@@ -90,6 +81,15 @@
       "source_path": "invariant_region_mlp/results/tangent_actor_icml_final_suite/inputs/test_bank_joint_concave_d100.npz",
       "source_commit": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
       "transformation": "deterministic first8rows of960;not representative paper-evaluation statistics"
+    }
+  ],
+  "external_inputs": [
+    {
+      "name": "ou_gmm_d100.npz",
+      "preparation": "python -m tangent_actor.prepare_ou",
+      "source_revision": "a0bd49437b2a534e4ec1231493d9eaf2e9a3945b",
+      "historical_npz_sha256": "3766e77dc79db2a3dd9d1d358665da8e0b7a46119bab3d012ae0fb033396e66e",
+      "upstream_revision": "e8616c2f531c9f95299b246a13c1180b8f02822a"
     }
   ]
 }

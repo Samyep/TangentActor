@@ -23,6 +23,11 @@ PDES = ('hjb_log','ou_gmm','allen_cahn','joint_concave','joint_convex','nonconve
 
 def data_path(name: str) -> Path:
     path=Path(__file__).with_name('_data')/name
+    if name == "ou_gmm_d100.npz" and not path.is_file():
+        from .prepare_ou import cache_path
+        path = cache_path()
+        if not path.is_file():
+            raise FileNotFoundError("Prepare the 100D OU/GMM input with: python -m tangent_actor.prepare_ou")
     if not path.is_file(): raise FileNotFoundError(f'Bundled input missing: {name}')
     return path
 

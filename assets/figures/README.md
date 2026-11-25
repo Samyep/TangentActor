@@ -16,6 +16,8 @@ private release inventory; they must not be committed to the public repository.
 | `benchmark/` | consolidated whole-function benchmark panels | PACE ICE final-suite whole-function results |
 | `ablation/` | actor-iteration/projection ablation in PNG and PDF | PACE ICE six-method ablation results |
 
+Original Tangent-Actor figures in this directory, including both PDF and PNG versions, are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [attribution and reuse](../../docs/LICENSE_STATUS.md) for a credit line.
+
 ## Current manuscript mapping
 
 | Manuscript role | Source file | GitHub preview |

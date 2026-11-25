@@ -96,4 +96,4 @@ Initial validation found a missing sha256 import in an extracted selector helper
 
 ## Limits
 
-CPU packaging validation does not establish GPU compatibility across all PyTorch versions, paper-scale convergence, or reproduction of every baseline run. Numerical kernels are retained; portable seed streams, the MLP common selector and high-dimensional final-iterate policy are explicit adaptations. LICENSE_PENDING and artifact hosting remain publication tasks.
+CPU packaging validation does not establish GPU compatibility across all PyTorch versions, paper-scale convergence, or reproduction of every baseline run. Numerical kernels are retained; portable seed streams, the MLP common selector and high-dimensional final-iterate policy are explicit adaptations. See [current licensing and attribution](docs/LICENSE_STATUS.md) and [the example checkpoint](artifacts/checkpoints/README.md) for the current release status.

@@ -14,10 +14,9 @@ martingale control variates.**
 </div>
 
 > [!IMPORTANT]
-> This is a private release candidate for the core algorithm, not the complete
-> cluster-study reproduction. **LICENSE_PENDING:** no software license or
-> third-party redistribution determination should be inferred until the owner
-> selects and reviews a license.
+> This release candidate covers the standalone algorithm. See the [runner scope](docs/RUNNER_SCOPE.md) for paper-reproduction coverage.
+>
+> [MIT software license](LICENSE) · [Figure and checkpoint terms](docs/LICENSE_STATUS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Cite the manuscript](CITATION.cff)
 
 ![OU--Gaussian-mixture HJB solution slice, gradient field, and solution surface](assets/figures/paper/ou_gmm_intro.png)
 
@@ -38,6 +37,8 @@ ablation variants, compact data, and runnable CPU examples.
 | Single-point RMSE | 20 settings | **Lowest in 20/20 settings** |
 | Learned outputs | Value and gradient fields | One terminal-aware actor supplies both |
 | Released evidence | Method, scaling, compute, ablations, fields, compact data | Vector figures plus GitHub previews |
+
+The headline rankings above refer to the manuscript. The [archived whole-function table](results/WHOLE_FUNCTION_FINAL_REPORT.md) covers an earlier seven-PDE, single-seed experiment (35/35 settings). The final three-seed and single-point headline tables are not bundled here.
 
 ## Run on CPU
 
@@ -203,21 +204,19 @@ for formats and provenance.
 
 ## Data, compact results, and checkpoints
 
-- `data/`: six small frozen OU inputs, three eight-state test-bank crops, and frozen B6 parameters. The same bytes are packaged in `tangent_actor/_data/` so installed wheels work outside the repository.
+- `data/`: five small frozen OU inputs, three eight-state test-bank crops, and frozen B6 parameters. For the 100D OU/GMM benchmark, run `python -m tangent_actor.prepare_ou` once to fetch and verify its two upstream parameter tensors. The same bytes are packaged in `tangent_actor/_data/` so installed wheels work outside the repository.
 - `results/`: the frozen protocol, compact historical CSV/JSON summaries, ablation and high-dimensional reports, and four historical PDF figures. Missing/incomplete cells remain identified; smoke results are not substituted for paper results.
-- `artifacts/`: external retention manifests with sizes and SHA-256. No raw predictions, large reference NPZ, cache, logs, or checkpoint binary is tracked by this candidate.
+- `artifacts/`: inventories of historical experiment artifacts and checksums.
 
-Two representative paper checkpoints are supplied in a **separate handoff artifact**: HJB-Log d50, seed 0, iteration 4; joint-concave d100, seed 0, iteration 3. Both original bytes and a portable state-dict conversion are retained. After unpacking that artifact next to this directory:
+### Try an example checkpoint
+
+A [5 KB CPU example checkpoint](examples/weights/joint_d4_smoke.pt) is included. It comes from the 4D coupled nonconvex example (seed 0, selected update 1 of 2). To load it and evaluate eight reproducible states without training:
 
 ```bash
-python examples/evaluate_checkpoint.py \
-  --checkpoint ../handoff/checkpoints/hjb_log_d50_mature_s0_a4.pt \
-  --bank test_bank_hjb_log_d50_tiny.npz
-python examples/evaluate_checkpoint.py \
-  --checkpoint ../handoff/checkpoints/joint_concave_d100_k2_mature_s0_a3.pt
+python examples/evaluate_checkpoint.py --checkpoint examples/weights/joint_d4_smoke.pt --sample-states 8
 ```
 
-The eight-state, 16-path examples verify loading and finite evaluation. The historical accuracy numbers in the checkpoint manifest use 960 states, 1,024 paths and 64 time steps; these examples do not reproduce those statistics. All original checkpoints require retention. “Outside ordinary Git” never means “can be deleted.” No external hosting URL has been invented.
+This small model demonstrates the loading and evaluation API. The [checkpoint inventory](artifacts/checkpoints/README.md) records the separate historical paper models.
 
 ## Repository layout
 
@@ -225,7 +224,7 @@ The eight-state, 16-path examples verify loading and finite evaluation. The hist
 TangentActor/
 |-- tangent_actor/          # reusable actors, FK/MCV kernels, PDE interfaces
 |-- configs/                # smoke, mature-budget, and ablation configurations
-|-- examples/               # training and checkpoint-evaluation examples
+|-- examples/               # training, checkpoint evaluation and one example weight
 |-- tests/                  # 44 release-validation tests
 |-- data/                   # small frozen inputs and tiny test-bank crops
 |-- results/                # compact historical results and vector figures
@@ -234,6 +233,21 @@ TangentActor/
 |-- scripts/                # training, data audit, and figure utilities
 `-- docs/                   # algorithm, provenance, scope, and validation notes
 ```
+
+## Citation
+
+If Tangent-Actor is used for a comparison or as a basis for new work, please cite the manuscript:
+
+```bibtex
+@unpublished{wang2026tangentactor,
+  author = {Wang, Yeping},
+  title  = {{Tangent-Actor}: Learning to Linearize High-Dimensional Semilinear {PDEs}},
+  year   = {2026},
+  note   = {Manuscript}
+}
+```
+
+GitHub also offers this citation through [CITATION.cff](CITATION.cff).
 
 ## Verification and provenance
 

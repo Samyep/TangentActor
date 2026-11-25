@@ -28,5 +28,7 @@ algorithm scope, checkpoint instructions, and limitations.
 No file under `tangent_actor/`, no configuration, no bundled numerical data,
 and no compact result table was modified during the visual merge.
 
+The original scan in `PUBLIC_SCAN.json` records the license status at import. See [current licensing](LICENSE_STATUS.md) for the maintained terms.
+
 The private full preservation archive and checkpoint binaries are not part of
 ordinary Git history.
